@@ -1,0 +1,15 @@
+{
+  "name": "lina-blog",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Root Tina config package for Lina blog",
+  "type": "module",
+  "scripts": {
+    "tina:build": "npx @tinacms/cli build",
+    "tina:dev": "npx @tinacms/cli dev -c \"cd site && python -m http.server 4321\""
+  },
+  "dependencies": {
+    "@tinacms/cli": "^2.1.9",
+    "tinacms": "^3.6.1"
+  }
+}
