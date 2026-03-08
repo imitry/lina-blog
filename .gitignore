@@ -6,6 +6,7 @@ npm-debug.log*
 site/admin/
 site/.tina/
 site/tina/__generated__/
+site/release/
 
 # Env files
 .env
