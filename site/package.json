@@ -13,5 +13,9 @@
   "keywords": [],
   "author": "",
   "license": "MIT",
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "@tinacms/cli": "^2.1.9",
+    "tinacms": "^3.6.1"
+  }
 }

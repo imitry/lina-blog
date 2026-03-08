@@ -5,6 +5,7 @@ npm-debug.log*
 # Tina build output
 site/admin/
 site/.tina/
+site/tina/__generated__/
 
 # Env files
 .env
