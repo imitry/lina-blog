@@ -1,0 +1,17 @@
+{
+  "name": "site",
+  "version": "1.0.0",
+  "description": "Lina blog static site with Tina CMS content management",
+  "main": "index-codex.html",
+  "scripts": {
+    "sync:codex": "node ./scripts/sync-codex-page.mjs",
+    "tina:dev": "npm run sync:codex && npx @tinacms/cli dev -c \"python -m http.server 4321\"",
+    "tina:build": "npm run sync:codex && npx @tinacms/cli build",
+    "release:prepare": "npm run sync:codex && powershell -ExecutionPolicy Bypass -File ./scripts/prepare-release.ps1",
+    "test": "echo \"No automated tests configured\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module"
+}

@@ -1,0 +1,16 @@
+# Node
+**/node_modules/
+npm-debug.log*
+
+# Tina build output
+site/admin/
+site/.tina/
+
+# Env files
+.env
+.env.local
+site/.env
+
+# OS/editor
+.DS_Store
+Thumbs.db

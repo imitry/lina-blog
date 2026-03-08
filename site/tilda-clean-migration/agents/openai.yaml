@@ -1,0 +1,6 @@
+version: 1
+skill:
+  name: tilda-clean-migration
+  display_name: Tilda Clean Migration
+  short_description: Clean and version Tilda HTML exports with local CSS and responsive behavior JS.
+  default_prompt: Clean this Tilda export into the next versioned codex HTML, make it mobile-friendly for Zero blocks, preserve required behavior, and run the migration audit.
